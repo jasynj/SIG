@@ -85,7 +85,7 @@ The app uses Zustand with localStorage persistence for:
 ## Next Steps (Future Enhancements)
 
 1. **Data Ingestion**: Connect to real APIs (yfinance, Polygon) or CSV upload
-2. **Backend Integration**: Enable Youbase for PostgreSQL persistence and user auth
+2. **Backend Integration**: Enable PostgreSQL persistence and user auth
 3. **Paper Trading**: Replay mode and live market simulation
 4. **Enhanced Analytics**: PDF/HTML report export, trades on price charts
 5. **Additional Order Types**: Limit orders, stop-loss, take-profit
