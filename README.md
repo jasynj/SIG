@@ -93,5 +93,4 @@ The app uses Zustand with localStorage persistence for:
 ## Important Notes
 
 - Currently runs entirely client-side with mock data
-- For full backend functionality (API, database, auth), enable Youbase
 - Build output goes to `dist/` directory
