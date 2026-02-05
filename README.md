@@ -96,4 +96,4 @@ The app uses Zustand with localStorage persistence for:
 - Build output goes to `dist/` directory
 
 ## Current Updates
-Currently working on replacing mock OHLCV data with live and historical market data from real databases and APIs to enable more realistic backtesting and strategy evaluation. Deployment is ongoing.
+Currently working on replacing mock OHLCV data with live and historical market data from real databases and APIs to enable more realistic backtesting and strategy evaluation. Deployment is on hold.
